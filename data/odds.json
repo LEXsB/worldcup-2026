@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T14:43:33+00:00",
+  "updatedAt": "2026-12-02T13:36:52+00:00",
   "source": null,
   "sourcesTried": [
     {
@@ -10,7 +10,7 @@
     {
       "source": "espn",
       "ok": false,
-      "error": "400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20261201-20260720"
+      "error": "400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20261202-20260720"
     }
   ],
   "count": 0,
